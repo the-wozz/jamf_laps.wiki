@@ -24,28 +24,28 @@ Requirements:
 **All options/locations must be between the quotations!**
 
 IBM Notifier location, using S.U.P.E.R.M.A.N built-in IBM Notifier location for ease of use
-`ibmNotifier="/Library/Management/super/IBM Notifier.app/Contents/MacOS/IBM Notifier"`
+* `ibmNotifier="/Library/Management/super/IBM Notifier.app/Contents/MacOS/IBM Notifier"`
 
 Swift Dialog bin location, default Swift Dialog bin location
-`swiftDialog="/usr/local/bin/dialog"`
+* `swiftDialog="/usr/local/bin/dialog"`
 
 Set location of desired image to set notification icon for BOTH notification tools
-`notificationIcon="/Location/filename.png"`
+* `notificationIcon="/Location/filename.png"`
 
 Set notification tool choice (1=IBM Notifier 2=Swift Dialog, blank will result in 1)
-`toolChoice="2"`
+* `toolChoice="2"`
 
 Shows some detailed info in Terminal output, helpful when troubleshooting`
-`verboseMode="0"`
+* `verboseMode="0"`
 
 Automatically finds Jamf Pro URL configures LAPS to use [0 = disabled, 1 = enabled, default is 0], this will overwrite the 'static jamfProURL above!
-`autoFindURL="1"`
+* `autoFindURL="1"`
 
 Jamf Pro Policy trigger for IBM Notifier pkg
-`ibmPolicy=""`
+* `ibmPolicy=""`
 
 Jamf Pro Policy trigger for Swift Dialog pkg
-`swiftPolicy=""`
+* `swiftPolicy=""`
 
 Timer to display LAPS results, valid for BOTH tools, timer is calculated in seconds, displayed in minutes:seconds
-`popupTimer="900"`
+* `popupTimer="900"`
