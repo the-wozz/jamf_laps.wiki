@@ -11,10 +11,12 @@ Swift Dialog prompt:
 ## How to use Woz Jamf LAPS:
 Recommended way to use is a Jamf Policy 'ongoing' that runs this script with availability through Self Service for a Desk Side Tech (controlled access!).
 
-Requirements: 
+Requirements:
+* macOS 11.x or later
 * Jamf Pro 10.48 or higher
 * Jamf LAPS Enabled [in environment] [LINK](https://learn.jamf.com/bundle/technical-paper-laps-current/page/Local_Administrator_Password_Solution.html)
 * Jamf Pro API Clients and Roles configured [LINK](https://learn.jamf.com/bundle/jamf-pro-documentation-current/page/API_Roles_and_Clients.html)
+* [IBM Notifier](https://github.com/IBM/mac-ibm-notifications) and/or [Swift Dialog](https://github.com/swiftDialog/swiftDialog)
 
 ### Must configure settings within the script:
 * `apiAccount="PUTYOURCLIENTIDHERE"`
