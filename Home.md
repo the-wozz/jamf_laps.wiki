@@ -2,14 +2,43 @@
 
 Check for Jamf Pro LAPS information on a machine via serial number, then proceeds to prompt LAPS information to the user. All done through Jamf API 'cleint' configured within 'Roles and Clients'. Prompts can be via 'IBM Notifier' or 'Swift Dialog'. IBM Notifier and Swift Dialog downloads are done through Jamf Pro Policies (for security) that can be set with a variable [for each].
 
-## How to use Woz Jamf LAPS
+Swift Dialog:
+<img width="727" alt="Screenshot 2023-10-11 at 12 01 30 PM" src="https://github.com/the-wozz/jamf_laps/assets/18219155/a0acafc4-004d-4e5c-97f3-9f515e95b6ff">
+
+
+## How to use Woz Jamf LAPS:
 
 Requirements: 
 * Jamf Pro 10.48 or higher
 * Jamf Pro API 'Clients and Roles' 
 
-### + Must configure settings within the script:
+### Must configure settings within the script:
 apiAccount="PUTYOURCLIENTIDHERE"
 apiPassword="PUTYOURCLIENTSECRETHERE"
 
+# IBM Notifier location, using S.U.P.E.R.M.A.N built-in IBM Notifier location for ease of use
+ibmNotifier="/Library/Management/super/IBM Notifier.app/Contents/MacOS/IBM Notifier"
 
+# Swift Dialog bin location # default Swift Dialog bin location
+swiftDialog="/usr/local/bin/dialog"
+
+# Set location of desired image to set notification icon for BOTH notification tools
+notificationIcon="/Location/filename.png"
+
+# Set Parameter # to set notification tool choice (1=IBM Notifier 2=Swift Dialog, default is 1=IBM Notifier)
+toolChoice="2"
+
+# Shows some detailed info in Terminal output
+verboseMode="0"
+
+# Automatically finds Jamf Pro URL configures LAPS to use [0 = disabled, 1 = enabled, default is 0], this will overwrite the 'static' jamfProURL above!
+autoFindURL="1"
+
+# Jamf Pro Policy trigger for IBM Notifier pkg
+ibmPolicy=""
+
+# Jamf Pro Policy trigger for Swift Dialog pkg
+swiftPolicy=""
+
+# Timer to display LAPS results, valid for BOTH tools, timer is calculated in seconds, displayed in minutes:seconds
+popupTimer="900"
