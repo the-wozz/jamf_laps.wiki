@@ -1,8 +1,10 @@
 # What Woz Jamf LAPS does:
 
-Check for Jamf Pro LAPS information on a machine via serial number, then proceeds to prompt LAPS information to the user. All done through a Jamf API 'client' configured within Jamf 'API Roles and Clients'. Prompts can be via 'IBM Notifier' or 'Swift Dialog'. IBM Notifier and Swift Dialog downloads are done through Jamf Pro Policies (for security) that can be set with a variable [for each].
+Check for Jamf Pro LAPS information on a machine via serial number, then proceeds to prompt LAPS information to the user. All done through a Jamf API 'client' configured within Jamf 'API Roles and Clients'. Prompts can be via 'IBM Notifier' or 'Swift Dialog'.
 
-Swift Dialog:
+A lot of "fail-safes" contained and customizable settings from the icon to automatic downloading of the notification tool via a Jamf Pro policy trigger. See below for more information.
+
+Swift Dialog prompt:
 <img width="727" alt="Screenshot 2023-10-11 at 12 01 30 PM" src="https://github.com/the-wozz/jamf_laps/assets/18219155/a0acafc4-004d-4e5c-97f3-9f515e95b6ff">
 
 
@@ -19,7 +21,7 @@ Requirements:
 * `apiPassword="PUTYOURCLIENTSECRETHERE"`
 
 ### Customizable Settings:
-All options/locations must be between the quotations!
+**All options/locations must be between the quotations!**
 
 IBM Notifier location, using S.U.P.E.R.M.A.N built-in IBM Notifier location for ease of use
 `ibmNotifier="/Library/Management/super/IBM Notifier.app/Contents/MacOS/IBM Notifier"`
