@@ -18,6 +18,7 @@ Requirements:
 * Jamf Pro API Roles and Clients configured [LINK](https://learn.jamf.com/bundle/jamf-pro-documentation-current/page/API_Roles_and_Clients.html)
 **with** the following Privileges:
 <img width="1150" alt="Screenshot 2023-10-11 at 1 32 34 PM" src="https://github.com/the-wozz/jamf_laps/assets/18219155/d099bbc1-7a32-412d-87ef-27e974c73c14">
+
 * [IBM Notifier](https://github.com/IBM/mac-ibm-notifications) and/or [Swift Dialog](https://github.com/swiftDialog/swiftDialog)
 
 ### Must configure settings within the script:
