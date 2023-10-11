@@ -17,6 +17,8 @@ Requirements:
 * `apiPassword="PUTYOURCLIENTSECRETHERE"`
 
 ### Customizable Settings:
+All options/locations must be between the quotations!
+
 IBM Notifier location, using S.U.P.E.R.M.A.N built-in IBM Notifier location for ease of use
 `ibmNotifier="/Library/Management/super/IBM Notifier.app/Contents/MacOS/IBM Notifier"`
 
