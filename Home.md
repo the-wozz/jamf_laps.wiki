@@ -9,7 +9,7 @@ Swift Dialog prompt:
 
 
 ## How to use Woz Jamf LAPS:
-Recommended way to use is a Policy that runs this script with availability through Self Service for Desk Side Techs.
+Recommended way to use is a Jamf Policy 'ongoing' that runs this script with availability through Self Service for a Desk Side Tech (controlled access!).
 
 Requirements: 
 * Jamf Pro 10.48 or higher
@@ -21,7 +21,8 @@ Requirements:
 * `apiPassword="PUTYOURCLIENTSECRETHERE"`
 
 ### Customizable Settings:
-**All options/locations must be between the quotations!**
+
+**All options/locations should be between the quotations!**
 
 IBM Notifier location, using S.U.P.E.R.M.A.N built-in IBM Notifier location for ease of use
 * `ibmNotifier="/Library/Management/super/IBM Notifier.app/Contents/MacOS/IBM Notifier"`
@@ -35,7 +36,7 @@ Set location of desired image to set notification icon for BOTH notification too
 Set notification tool choice (1=IBM Notifier 2=Swift Dialog, blank will result in 1)
 * `toolChoice="2"`
 
-Shows some detailed info in Terminal output, helpful when troubleshooting`
+Shows some detailed info in Terminal output, helpful when troubleshooting
 * `verboseMode="0"`
 
 Automatically finds Jamf Pro URL configures LAPS to use [0 = disabled, 1 = enabled, default is 0], this will overwrite the 'static jamfProURL above!
