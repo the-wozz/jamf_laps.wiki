@@ -1,6 +1,6 @@
-# What Woz Jamf LAPS does:
+# What 'Woz' Jamf LAPS does:
 
-Check for Jamf Pro LAPS information on a machine via serial number, then proceeds to prompt LAPS information to the user. All done through a Jamf API 'client' configured within Jamf 'API Roles and Clients'. Prompts can be via 'IBM Notifier' or 'Swift Dialog'.
+Checks for Jamf Pro LAPS information on a machine via serial number, then proceeds to prompt LAPS information to the user. All done through a Jamf API 'client' configured within Jamf 'API Roles and Clients'. Prompts can be via 'IBM Notifier' or 'Swift Dialog'.
 
 A lot of "fail-safes" contained within, automatic finding of the Jamf Pro URL, and customizable settings from the icon to automatic downloading of the notification tool via a Jamf Pro policy trigger. See below for more information.
 
@@ -8,10 +8,10 @@ Swift Dialog prompt:
 <img width="727" alt="Screenshot 2023-10-11 at 12 01 30 PM" src="https://github.com/the-wozz/jamf_laps/assets/18219155/a0acafc4-004d-4e5c-97f3-9f515e95b6ff">
 
 
-## How to use Woz Jamf LAPS:
+## How to use 'Woz' Jamf LAPS:
 Recommended way to use is a Jamf Policy 'ongoing' that runs this script with availability through Self Service for a Desk Side Tech (controlled access!).
 
-Requirements:
+**Requirements**:
 * macOS 11.x or later
 * Jamf Pro 10.48 or higher
 * Jamf Local Administrator Password Solution [LINK](https://learn.jamf.com/bundle/technical-paper-laps-current/page/Local_Administrator_Password_Solution.html)
