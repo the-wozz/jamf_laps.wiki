@@ -44,10 +44,11 @@ Set notification tool choice (1=IBM Notifier 2=Swift Dialog, blank will result i
 Shows some detailed info in Terminal output, helpful when troubleshooting
 * `verboseMode="0"`
 
-Automatically finds Jamf Pro URL configures LAPS to use [0 = disabled, 1 = enabled, default is 0], this will overwrite the static jamfProURL above!
-This is done by looking for the Jamf Plist on the machine that the script is executed from. If no Jamf Plist is found, it will prompt the user for the COMPANY name of the Jamf Pro URL. 
-* `autoFindURL="1"`
+Automatically finds Jamf Pro URL and configures LAPS to use it
+[0 = disabled, 1 = enabled, default is 0]
+This is done by looking for the Jamf Plist on the machine that the script is executed from. If no Jamf Plist is found, it will prompt the user for the COMPANY name of the Jamf Pro URL.
 If you prefer to provide your own url, you can set this to 0 and then define your JSS information in the jamfProURL variable.
+* `autoFindURL="1"`
 
 Jamf Pro Policy trigger for IBM Notifier pkg
 * `ibmPolicy=""`
