@@ -10,11 +10,11 @@ Swift Dialog:
 
 Requirements: 
 * Jamf Pro 10.48 or higher
-* Jamf Pro API 'Clients and Roles' 
+* Jamf Pro API 'Clients and Roles' client configured
 
 ### Must configure settings within the script:
-apiAccount="PUTYOURCLIENTIDHERE"
-apiPassword="PUTYOURCLIENTSECRETHERE"
+* `apiAccount="PUTYOURCLIENTIDHERE"`
+* `apiPassword="PUTYOURCLIENTSECRETHERE"`
 
 ### Customizable Settings:
 IBM Notifier location, using S.U.P.E.R.M.A.N built-in IBM Notifier location for ease of use
