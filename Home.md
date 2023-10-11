@@ -14,7 +14,7 @@ Recommended way to use is a Jamf Policy 'ongoing' that runs this script with ava
 Requirements:
 * macOS 11.x or later
 * Jamf Pro 10.48 or higher
-* Jamf Local Administrator Password Solution enabled [LINK](https://learn.jamf.com/bundle/technical-paper-laps-current/page/Local_Administrator_Password_Solution.html)
+* Jamf Local Administrator Password Solution [LINK](https://learn.jamf.com/bundle/technical-paper-laps-current/page/Local_Administrator_Password_Solution.html)
 * Jamf Pro API Roles and Clients configured [LINK](https://learn.jamf.com/bundle/jamf-pro-documentation-current/page/API_Roles_and_Clients.html)
 **with** the following Privileges:
 <img width="1150" alt="Screenshot 2023-10-11 at 1 32 34 PM" src="https://github.com/the-wozz/jamf_laps/assets/18219155/d099bbc1-7a32-412d-87ef-27e974c73c14">
@@ -35,7 +35,7 @@ IBM Notifier location, using S.U.P.E.R.M.A.N built-in IBM Notifier location for 
 Swift Dialog bin location, default Swift Dialog bin location
 * `swiftDialog="/usr/local/bin/dialog"`
 
-Set location of desired image to set notification icon for BOTH notification tools
+Set location of desired image to set notification icon for BOTH notification tools. Refer to the notification tools documentation on what file types are accepted. PNG is always a safe bet to use.
 * `notificationIcon="/Location/filename.png"`
 
 Set notification tool choice (1=IBM Notifier 2=Swift Dialog, blank will result in 1)
@@ -44,8 +44,10 @@ Set notification tool choice (1=IBM Notifier 2=Swift Dialog, blank will result i
 Shows some detailed info in Terminal output, helpful when troubleshooting
 * `verboseMode="0"`
 
-Automatically finds Jamf Pro URL configures LAPS to use [0 = disabled, 1 = enabled, default is 0], this will overwrite the 'static jamfProURL above!
+Automatically finds Jamf Pro URL configures LAPS to use [0 = disabled, 1 = enabled, default is 0], this will overwrite the static jamfProURL above!
+This is done by looking for the Jamf Plist on the machine that the script is executed from. If no Jamf Plist is found, it will prompt the user for the COMPANY name of the Jamf Pro URL. 
 * `autoFindURL="1"`
+If you prefer to provide your own url, you can set this to 0 and then define your JSS information in the jamfProURL variable.
 
 Jamf Pro Policy trigger for IBM Notifier pkg
 * `ibmPolicy=""`
