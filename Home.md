@@ -18,8 +18,7 @@ Recommended way to use is a Jamf Policy 'ongoing' that runs this script with ava
 * Jamf Local Administrator Password Solution [LINK](https://learn.jamf.com/bundle/technical-paper-laps-current/page/Local_Administrator_Password_Solution.html)
 * Jamf Pro API Roles and Clients configured [LINK](https://learn.jamf.com/bundle/jamf-pro-documentation-current/page/API_Roles_and_Clients.html)
 **with** the following Privileges:
-* **Update Local Admin Password Settings and Send Local Admin Password Command are NOT required. Future version features may require these**
-<img width="1150" alt="Screenshot 2023-10-11 at 1 32 34 PM" src="https://github.com/the-wozz/jamf_laps/assets/18219155/d099bbc1-7a32-412d-87ef-27e974c73c14">
+<img width="1149" alt="Screenshot 2023-10-12 at 7 11 50 AM" src="https://github.com/the-wozz/jamf_laps/assets/18219155/66b591f8-5819-43e0-b4f8-591c8f1f0df2">
 
 
 ### Must configure settings within the script:
