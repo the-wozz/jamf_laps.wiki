@@ -14,12 +14,13 @@ Recommended way to use is a Jamf Policy 'ongoing' that runs this script with ava
 **Requirements**:
 * macOS 11.x or later
 * Jamf Pro 10.48 or higher
+* [IBM Notifier](https://github.com/IBM/mac-ibm-notifications) and/or [Swift Dialog](https://github.com/swiftDialog/swiftDialog)
 * Jamf Local Administrator Password Solution [LINK](https://learn.jamf.com/bundle/technical-paper-laps-current/page/Local_Administrator_Password_Solution.html)
 * Jamf Pro API Roles and Clients configured [LINK](https://learn.jamf.com/bundle/jamf-pro-documentation-current/page/API_Roles_and_Clients.html)
 **with** the following Privileges:
+* **Update Local Admin Password Settings and Send Local Admin Password Command are NOT required. Future version features may require these**
 <img width="1150" alt="Screenshot 2023-10-11 at 1 32 34 PM" src="https://github.com/the-wozz/jamf_laps/assets/18219155/d099bbc1-7a32-412d-87ef-27e974c73c14">
 
-* [IBM Notifier](https://github.com/IBM/mac-ibm-notifications) and/or [Swift Dialog](https://github.com/swiftDialog/swiftDialog)
 
 ### Must configure settings within the script:
 * `apiAccount="PUTYOURCLIENTIDHERE"`
