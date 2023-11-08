@@ -13,7 +13,8 @@ Recommended way to use is a Jamf Policy 'ongoing' that runs this script with ava
 
 Input any Jamf Pro managed device's serial number into the window and click 'Submit' it is that easy!
 
-If no serial number is inputted, and 'Submit' is pressed, the machine's serial number that the policy ran from will be used. Please allow up to 10 seconds for the API call to work in the background before a result is shown:
+If no serial number is inputted, and 'Submit' is pressed, the machine's serial number that the policy ran from will be used. **Please allow up to 10 seconds** for the API call to work in the background before a result is shown:
+
 
 A 'Help icon' is displayed on the results window, 
 
