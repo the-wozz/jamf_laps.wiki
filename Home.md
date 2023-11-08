@@ -1,6 +1,6 @@
 # What 'Woz' Jamf LAPS does:
 
-Checks for Jamf Pro LAPS information on a machine via serial number, then proceeds to prompt LAPS information to the user. All done through a Jamf API 'client' configured within Jamf 'API Roles and Clients'. Prompts can be via 'IBM Notifier' or 'Swift Dialog'.
+Checks for Jamf Pro LAPS information on a machine via serial number, then proceeds to prompt LAPS information to the user. All done through a Jamf API 'client' configured within Jamf 'API Roles and Clients'. Notifications can be delivered via 'IBM Notifier' or 'Swift Dialog'. 'Swift Dialog' is _preferred_ as it is more customizable.
 
 A lot of "fail-safes" contained within (serial number not found, serial number not managed, too short of serial number, too long of serial number) automatic finding of the Jamf Pro URL, and customizable settings from the icon to automatic downloading of the notification tool via a Jamf Pro policy trigger. See below for more information.
 
@@ -13,7 +13,7 @@ Recommended way to use 'Woz' Jamf LAPS is creating a Jamf Pro policy set to 'Ong
 
 Create Jamf Pro policies for each notification tool; 'IBM Notifier' and 'Swift Dialog' with a package payload for each. Set to 'Ongoing' with a 'Trigger name' and scoped to 'All Managed Clients'
 
-## How to Use Jamf LAPS:
+## How to Use 'Woz' Jamf LAPS:
 Input any Jamf Pro managed device's serial number into the window and click 'Submit' it is that easy!
 
 If no serial number is inputted, and 'Submit' is pressed, the machine's serial number that the policy ran from will be used. **Please allow up to 10 seconds** for the API call to work in the background before a result is shown. The password will be displayed for 15 minutes and then will automatically close, or if the 'OK' button is pressed.
