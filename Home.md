@@ -5,7 +5,7 @@ Checks for Jamf Pro LAPS information on a machine via serial number, then procee
 A lot of "fail-safes" contained within (serial number not found, serial number not managed, too short of serial number, too long of serial number) automatic finding of the Jamf Pro URL, and customizable settings from the icon to automatic downloading of the notification tool via a Jamf Pro policy trigger. See below for more information.
 
 Swift Dialog prompt:
-<img width="727" alt="Screenshot 2023-10-11 at 12 01 30 PM" src="https://github.com/the-wozz/jamf_laps/assets/18219155/a0acafc4-004d-4e5c-97f3-9f515e95b6ff">
+<img width="727" alt="Screenshot 2023-11-08 at 9 55 14 AM" src="https://github.com/the-wozz/jamf_laps/assets/18219155/a28c55e2-4e64-4022-88b5-5e9f5c1412b4">
 
 
 ## How to Set-up Jamf LAPS:
