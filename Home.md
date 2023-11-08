@@ -7,6 +7,19 @@ A lot of "fail-safes" contained within (serial number not found, serial number n
 Swift Dialog prompt:
 <img width="727" alt="Screenshot 2023-11-08 at 9 55 14 AM" src="https://github.com/the-wozz/jamf_laps/assets/18219155/a28c55e2-4e64-4022-88b5-5e9f5c1412b4">
 
+## Requirements:
+* macOS 11.x or later
+* Jamf Pro 10.48 or higher
+* [IBM Notifier](https://github.com/IBM/mac-ibm-notifications) and/or [Swift Dialog](https://github.com/swiftDialog/swiftDialog)
+* Jamf Local Administrator Password Solution [LINK](https://learn.jamf.com/bundle/technical-paper-laps-current/page/Local_Administrator_Password_Solution.html)
+* Jamf Pro API Roles and Clients configured [LINK](https://learn.jamf.com/bundle/jamf-pro-documentation-current/page/API_Roles_and_Clients.html)
+**with** the following Privileges:
+<img width="1149" alt="Screenshot 2023-10-12 at 7 11 50 AM" src="https://github.com/the-wozz/jamf_laps/assets/18219155/66b591f8-5819-43e0-b4f8-591c8f1f0df2">
+
+
+### Must configure settings within the script:
+* `apiAccount="PUTYOURCLIENTIDHERE"`
+* `apiPassword="PUTYOURCLIENTSECRETHERE"`
 
 ## How to Set-up Jamf LAPS:
 Recommended way to use 'Woz' Jamf LAPS is creating a Jamf Pro policy set to 'Ongoing' with availability through Self Service for a Desk Side Tech (controlled access!).
@@ -22,19 +35,7 @@ If no serial number is inputted, and 'Submit' is pressed, the machine's serial n
 A 'Help icon' is displayed on the results window for 'Not Available' passwords, 
 <img width="727" alt="MicrosoftTeams-image (4) 2" src="https://github.com/the-wozz/jamf_laps/assets/18219155/6bf87ed6-e18f-4b53-9572-a65281925277">
 
-**Requirements**:
-* macOS 11.x or later
-* Jamf Pro 10.48 or higher
-* [IBM Notifier](https://github.com/IBM/mac-ibm-notifications) and/or [Swift Dialog](https://github.com/swiftDialog/swiftDialog)
-* Jamf Local Administrator Password Solution [LINK](https://learn.jamf.com/bundle/technical-paper-laps-current/page/Local_Administrator_Password_Solution.html)
-* Jamf Pro API Roles and Clients configured [LINK](https://learn.jamf.com/bundle/jamf-pro-documentation-current/page/API_Roles_and_Clients.html)
-**with** the following Privileges:
-<img width="1149" alt="Screenshot 2023-10-12 at 7 11 50 AM" src="https://github.com/the-wozz/jamf_laps/assets/18219155/66b591f8-5819-43e0-b4f8-591c8f1f0df2">
 
-
-### Must configure settings within the script:
-* `apiAccount="PUTYOURCLIENTIDHERE"`
-* `apiPassword="PUTYOURCLIENTSECRETHERE"`
 
 ### Customizable Settings:
 
