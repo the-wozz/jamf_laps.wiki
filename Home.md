@@ -8,8 +8,15 @@ Swift Dialog prompt:
 <img width="727" alt="Screenshot 2023-10-11 at 12 01 30 PM" src="https://github.com/the-wozz/jamf_laps/assets/18219155/a0acafc4-004d-4e5c-97f3-9f515e95b6ff">
 
 
-## How to use 'Woz' Jamf LAPS:
+## How to use Jamf LAPS:
 Recommended way to use is a Jamf Policy 'ongoing' that runs this script with availability through Self Service for a Desk Side Tech (controlled access!).
+
+Input any Jamf Pro managed device's serial number into the window and click 'Submit' it is that easy!
+
+If no serial number is inputted, and 'Submit' is pressed, the machine's serial number that the policy ran from will be used. Please allow up to 10 seconds for the API call to work in the background before a result is shown:
+
+A 'Help icon' is displayed on the results window, 
+
 
 **Requirements**:
 * macOS 11.x or later
